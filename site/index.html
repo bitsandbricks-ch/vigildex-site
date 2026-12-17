@@ -3,101 +3,337 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vigildex: intelligence into action</title>
-  <meta name="description" content="Vigildex works out which of your customers are affected by an advisory, an end-of-life date or an alert pattern, proves it with evidence, and turns it into one approved action per customer.">
+  <title>Vigildex: every advisory, every customer, one action</title>
+  <meta name="description" content="Vigildex shows MSPs which customers are affected by a vulnerability, an end-of-life date or an alert pattern, proves it with evidence, and turns it into one approved action per customer.">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1e1b4b">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+
   <header class="top">
     <div class="wrap top-row">
       <a class="brand" href="./" aria-label="Vigildex home">
-        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+        <svg class="mark" width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
           <rect x=".5" y=".5" width="31" height="31" rx="7" class="logo-tile"/>
           <path d="M8 9l8 15 8-15" fill="none" class="logo-outer" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M12.5 9 16 15.5 19.5 9" fill="none" class="logo-inner" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <span>Vigil<span class="accent">dex</span></span>
       </a>
-      <nav aria-label="Main">
+      <nav aria-label="Main" class="nav">
         <a href="#features">Features</a>
+        <a href="#platform">Platform</a>
+        <a href="#security">Security</a>
         <a href="#how">How it works</a>
         <a href="#pricing">Pricing</a>
-        <a href="#access">Request access</a>
       </nav>
+      <a class="btn btn-primary btn-sm" href="#access">Request access</a>
     </div>
   </header>
 
   <main id="main">
+    <!-- Hero -->
     <section class="hero">
+      <svg class="hero-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M8 9l8 15 8-15" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12.5 9 16 15.5 19.5 9" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="wrap hero-inner">
+        <p class="pill"><span class="pill-tag">Early access</span> Now inviting MSPs to try Vigildex</p>
+        <h1>Every advisory. Every customer. <span class="warm">One action.</span></h1>
+        <p class="hero-lead">Vigildex tells you which of your customers are affected by a new vulnerability, an end-of-life date or an alert pattern, proves it with evidence, and turns it into one approved mail, case or check per customer.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#access">Request early access <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#features">See what it does</a>
+        </div>
+        <ul class="hero-points">
+          <li>Runs on your own infrastructure</li>
+          <li>Customers kept apart in the database</li>
+          <li>No tracking, no lock-in</li>
+        </ul>
+      </div>
+
+      <!-- Product preview -->
       <div class="wrap">
-        <p class="status">In early development. Not yet production-ready.</p>
-        <h1>Intelligence into action.</h1>
-        <p class="lead">Vigildex tells a service provider which of its customers are affected by something (a vulnerability, an end-of-life date, an alert pattern), proves it with evidence, and turns it into one approved action per customer: a mail, a case or a check.</p>
-        <p class="lead">It works with the tools you already run. It does not replace them.</p>
-        <p><a class="button" href="#access">Request early access</a></p>
+        <div class="window hero-window" role="img" aria-label="Preview of the Vigildex exposure overview with sample data">
+          <div class="window-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="url">vigildex.example.net/overview</span>
+            <span class="sample">Sample data</span>
+          </div>
+          <div class="app">
+            <aside class="app-nav">
+              <div class="app-org"><span class="av av-brown">NM</span>Northwind MSP</div>
+              <span class="app-link active">Overview</span>
+              <span class="app-link">Advisories <b class="count">4</b></span>
+              <span class="app-link">Exposure</span>
+              <span class="app-link">Devices</span>
+              <span class="app-link">Compliance</span>
+              <span class="app-group">Operate</span>
+              <span class="app-link">Campaigns</span>
+              <span class="app-link">Workflows</span>
+              <span class="app-link">Cases</span>
+            </aside>
+            <div class="app-main">
+              <div class="app-head">
+                <div><strong class="app-title">Good morning, Lea</strong><small>Thursday · Security engineer</small></div>
+                <span class="mini-btn">+ New campaign</span>
+              </div>
+              <div class="tiles">
+                <div class="tile"><small>Open advisories</small><b>14</b><em class="up">4 new today</em></div>
+                <div class="tile"><small>Customers affected</small><b>6</b><em>of 42</em></div>
+                <div class="tile"><small>Devices to fix</small><b>38</b><span class="bar"><span style="width:64%"></span></span></div>
+                <div class="tile"><small>Known exploited</small><b>2</b><em class="hot">KEV listed</em></div>
+              </div>
+              <div class="panels">
+                <div class="panel">
+                  <h4>Latest advisories</h4>
+                  <div class="row"><span class="sev sev-crit">9.8</span><span class="row-text"><b>Web UI privilege escalation</b><small>Router OS 17.x · 21 devices · 4 customers</small></span><span class="tag tag-kev">KEV</span></div>
+                  <div class="row"><span class="sev sev-high">8.1</span><span class="row-text"><b>SSL VPN heap overflow</b><small>Firewall OS 7.2 · 9 devices · 3 customers</small></span><span class="tag">Fix known</span></div>
+                  <div class="row"><span class="sev sev-med">5.3</span><span class="row-text"><b>SNMP denial of service</b><small>Switch OS 10.x · 8 devices · 2 customers</small></span><span class="tag">Workaround</span></div>
+                </div>
+                <div class="panel">
+                  <h4>Customer actions</h4>
+                  <div class="row"><span class="av">AL</span><span class="row-text"><b>Alpine Logistics</b><small>12 devices · mail drafted</small></span><span class="tag tag-warm">Review</span></div>
+                  <div class="row"><span class="av av-indigo">BW</span><span class="row-text"><b>Bergwerk Foods</b><small>7 devices · case open</small></span><span class="tag tag-ok">Sent</span></div>
+                  <div class="row"><span class="av av-brown">SK</span><span class="row-text"><b>Seetal Clinic</b><small>2 devices · check running</small></span><span class="tag">Checking</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="features" class="wrap">
-      <h2>What it does</h2>
-      <div class="grid">
-        <article>
-          <h3>Advisories</h3>
-          <p>Pulls vendor advisories from several sources, including CSAF feeds, and merges records about the same issue into one. Each advisory shows severity, known exploitation (KEV) and exploit likelihood (EPSS), and the fixed releases where the vendor publishes them.</p>
-        </article>
-        <article>
-          <h3>Exposure</h3>
-          <p>Matches advisories against your installed base and shows which customers and devices are affected. Inferences are labelled as such and are never shown as confirmed facts.</p>
-        </article>
-        <article>
-          <h3>Inventory</h3>
-          <p>Imports devices from your inventory, monitoring and documentation tools into one view per customer and site, with where each fact came from and how fresh it is.</p>
-        </article>
-        <article>
-          <h3>Compliance</h3>
-          <p>Runs best-practice and compliance checks against device configurations and compares them with your baselines, with the evidence behind each result.</p>
-        </article>
-        <article>
-          <h3>Operations for MSPs</h3>
-          <p>Correlates alerts into incidents per customer, runs workflows you design visually, and sends customer mails and tickets only after approval, once per customer, without duplicates.</p>
-        </article>
-        <article>
-          <h3>Multi-tenant by design</h3>
-          <p>Built for MSPs and MSSPs who serve many customers, and for single businesses with many sites. Customer data is kept apart at the database level.</p>
-        </article>
+    <div class="strip">
+      <div class="wrap strip-row">
+        <span><b>Built for MSPs and MSSPs</b>, and for IT teams with many sites</span>
+        <span>Works with the tools you already run</span>
+        <span>English, light and dark</span>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <section id="features" class="section tint">
+      <div class="wrap">
+        <p class="eyebrow">From advisory to action</p>
+        <h2>Hours of advisory work, done in minutes.</h2>
+        <p class="section-lead">Read the advisory, find the affected products, export the installed base, match customers, write the mails, open the cases. Vigildex does the chain for you and shows its evidence at every step.</p>
+
+        <div class="tour">
+          <div class="tour-list">
+            <div class="tour-item active">
+              <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 7v5c0 5 4 8 9 9 5-1 9-4 9-9V7z"/></svg>Advisories</h3>
+              <p>Vendor advisories from several sources, CSAF feeds included, merged into one record per issue, with known exploitation (KEV), exploit likelihood (EPSS) and fixed releases.</p>
+            </div>
+            <div class="tour-item">
+              <h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Exposure</h3>
+              <p>Which customers and devices are affected, with the evidence behind each match. Guesses are labelled as guesses, never shown as facts.</p>
+            </div>
+            <div class="tour-item">
+              <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg>Inventory</h3>
+              <p>Devices from your inventory, monitoring and documentation tools in one view per customer and site, with where each fact came from and how fresh it is.</p>
+            </div>
+            <div class="tour-item">
+              <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4 10-10"/></svg>Compliance</h3>
+              <p>Best-practice and compliance checks on device configurations, compared with your own baselines, with the evidence for every result.</p>
+            </div>
+          </div>
+
+          <div class="tour-side">
+          <div class="window" role="img" aria-label="Preview of one advisory and the customers it affects, with sample data">
+            <div class="window-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="url">vigildex.example.net/advisories/web-ui-escalation</span>
+              <span class="sample">Sample data</span>
+            </div>
+            <div class="adv">
+              <div class="adv-head">
+                <span class="sev sev-crit big">9.8</span>
+                <div><strong>Web UI privilege escalation</strong><small>Critical · Known exploited · Fixed in 17.9.4 and 17.12.2</small></div>
+                <span class="mini-btn">Preview campaign</span>
+              </div>
+              <div class="adv-table">
+                <div class="adv-row adv-th"><span>Customer</span><span>Devices</span><span>Evidence</span><span>Status</span></div>
+                <div class="adv-row"><span><span class="av">AL</span>Alpine Logistics</span><span>12</span><span>Version + feature in config</span><span class="tag tag-crit">Affected</span></div>
+                <div class="adv-row"><span><span class="av av-indigo">BW</span>Bergwerk Foods</span><span>7</span><span>Version match</span><span class="tag tag-crit">Affected</span></div>
+                <div class="adv-row"><span><span class="av av-brown">SK</span>Seetal Clinic</span><span>2</span><span>Model only, version unknown</span><span class="tag tag-warm">Please check</span></div>
+                <div class="adv-row"><span><span class="av">RT</span>Rhein Transport</span><span>5</span><span>Web UI disabled</span><span class="tag tag-ok">Not affected</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="window campaign" role="img" aria-label="Preview of a campaign waiting for approval, with sample data">
+            <div class="campaign-row">
+              <div><strong>Campaign preview</strong><small>Web UI privilege escalation · 2 customers affected, 1 to check</small></div>
+              <span class="tag tag-warm">Waiting for approval</span>
+            </div>
+            <div class="campaign-stats">
+              <span><b>3</b> customer mails drafted</span>
+              <span><b>2</b> cases to open</span>
+              <span><b>1</b> check to run</span>
+              <span><b>0</b> duplicates</span>
+            </div>
+          </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="how" class="wrap">
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>Connect</strong> the tools you already use through providers: inventory, monitoring, SIEM, ticketing and vendor feeds.</li>
-        <li><strong>Assess</strong> new advisories and events against each customer's devices, with evidence.</li>
-        <li><strong>Review</strong> the affected customers, the recipients and the drafted messages before anything is sent.</li>
-        <li><strong>Act</strong> once per customer: a mail, a case, a check, and track the remediation.</li>
-      </ol>
-      <p>Vigildex runs on your own infrastructure. It needs PostgreSQL; everything else is optional.</p>
+    <!-- Platform -->
+    <section id="platform" class="section">
+      <div class="wrap">
+        <p class="eyebrow">More than vulnerabilities</p>
+        <h2>One place to run operations for every customer.</h2>
+        <p class="section-lead">Vigildex connects to what you already run and adds the parts in between: correlation, approvals, workflows and the customer communication that follows.</p>
+        <div class="cards">
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span>
+            <h3>Event correlation</h3>
+            <p>Groups monitoring and SIEM alerts into incidents per customer, so one outage is one case, not fifty.</p>
+          </article>
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.5h4a3 3 0 0 1 3 3V14"/></svg></span>
+            <h3>Visual workflows</h3>
+            <p>Design your own "if this happens, do that" flows in a visual editor, from built-in steps and your integrations.</p>
+          </article>
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg></span>
+            <h3>Approved campaigns</h3>
+            <p>Drafts one mail and one case per affected customer. Nothing leaves until someone approves it, and nothing is sent twice.</p>
+          </article>
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7V3M15 7V3M7 7h10v4a5 5 0 0 1-10 0zM12 16v5"/></svg></span>
+            <h3>Integrations</h3>
+            <p>Providers for inventory, monitoring, SIEM, ticketing and vendor feeds. Add your own with the provider SDK.</p>
+          </article>
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2"/><circle cx="12" cy="12" r="3"/></svg></span>
+            <h3>AI assistant</h3>
+            <p>An optional assistant that explains advisories and drafts text, with your own AI connection per customer and redaction of sensitive data.</p>
+          </article>
+          <article class="card">
+            <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></span>
+            <h3>Customer portal</h3>
+            <p>Give each customer their own view of exposure, planned actions and reports, without access to anyone else's data.</p>
+          </article>
+        </div>
+
+        <div class="logos" aria-label="Examples of systems Vigildex has providers for">
+          <span>Cisco</span><span>Fortinet</span><span>Palo Alto Networks</span><span>Juniper</span><span>Aruba</span><span>NetBox</span><span>ServiceNow</span><span>Splunk</span><span>LogicMonitor</span><span>Prometheus</span><span>Jira</span><span>Microsoft</span>
+        </div>
+      </div>
     </section>
 
-    <section id="pricing" class="wrap">
-      <h2>Pricing</h2>
-      <p>Coming soon.</p>
+    <!-- Security -->
+    <section id="security" class="section dark">
+      <div class="wrap">
+        <p class="eyebrow eyebrow-light">Security first</p>
+        <h2>Built to hold your customers' most sensitive data.</h2>
+        <p class="section-lead">An MSP tool knows every customer's weak spots. Vigildex is designed on that assumption.</p>
+        <div class="sec-grid">
+          <div><h3>Self-hosted</h3><p>Runs inside your network. Only a small relay faces the internet; the core dials out to it.</p></div>
+          <div><h3>Tenant isolation</h3><p>Every customer's data is separated by row-level security in PostgreSQL, not only in application code.</p></div>
+          <div><h3>Post-quantum signatures</h3><p>Intel bundles are signed with ML-DSA-87 alongside Ed25519, following NSA CNSA 2.0.</p></div>
+          <div><h3>Tamper-evident audit</h3><p>Every action is logged, with signed checkpoints that raise an alarm if history is changed.</p></div>
+          <div><h3>Identity</h3><p>MFA, passkeys, SSO and SCIM, with just-in-time elevated access instead of standing admin rights.</p></div>
+          <div><h3>Approval first</h3><p>Customer mails wait for approval, and changes to checks need a second person to sign off.</p></div>
+        </div>
+      </div>
     </section>
 
-    <section id="access" class="wrap">
-      <h2>Request access</h2>
-      <p>Vigildex is in early development. To ask about early access, write to <a href="mailto:hello@vigildex.ch">hello@vigildex.ch</a>.</p>
+    <!-- How it works -->
+    <section id="how" class="section tint">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Up and running in four steps.</h2>
+        <p class="section-lead">Vigildex needs PostgreSQL. Everything else is optional.</p>
+        <ol class="steps">
+          <li><span class="num">1</span><h3>Install</h3><p>Run it with Docker Compose or Helm on your own servers.</p></li>
+          <li><span class="num">2</span><h3>Connect</h3><p>Add your inventory, monitoring, ticketing and vendor feeds as providers.</p></li>
+          <li><span class="num">3</span><h3>Review</h3><p>See affected customers, recipients and drafted messages before anything goes out.</p></li>
+          <li><span class="num">4</span><h3>Act</h3><p>Approve once per customer and follow each fix to the end.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+      <div class="wrap pricing">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2>Pricing is coming soon.</h2>
+          <p class="section-lead">We're working with early users on editions that fit MSPs of different sizes. Request access and we'll tell you first.</p>
+        </div>
+        <div class="price-card">
+          <span class="pill-tag">Coming soon</span>
+          <h3>Editions for MSPs, MSSPs and single businesses</h3>
+          <ul>
+            <li>Self-hosted</li>
+            <li>All customers in one installation</li>
+            <li>Optional intel feed with curated advisories</li>
+          </ul>
+          <a class="btn btn-primary" href="#access">Request access</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="access" class="section cta-wrap">
+      <div class="wrap">
+        <div class="cta">
+          <div>
+            <h2>Ready to stop doing advisories by hand?</h2>
+            <p>Vigildex is in early development. Tell us about your setup and we'll get in touch about early access.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="mailto:hello@vigildex.ch?subject=Vigildex%20early%20access">Request early access</a>
+            <a class="btn btn-ghost" href="mailto:hello@vigildex.ch">hello@vigildex.ch</a>
+          </div>
+          <svg class="cta-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M8 9l8 15 8-15" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap">
-      <p>© 2026 Vigildex. All rights reserved.</p>
-      <p>Product names and trademarks of other vendors belong to their owners and are used only to describe compatibility.</p>
-      <p>Privacy: this site sets no cookies and uses no analytics or trackers. It is hosted on GitHub Pages, which may log visitors' IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="./" aria-label="Vigildex home">
+          <svg class="mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+            <rect x=".5" y=".5" width="31" height="31" rx="7" class="logo-tile"/>
+            <path d="M8 9l8 15 8-15" fill="none" class="logo-outer" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12.5 9 16 15.5 19.5 9" fill="none" class="logo-inner" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Vigil<span class="accent">dex</span></span>
+        </a>
+        <p>Infrastructure intelligence and operations for service providers.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#platform">Platform</a>
+        <a href="#security">Security</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="#access">Request access</a>
+        <a href="mailto:hello@vigildex.ch">hello@vigildex.ch</a>
+      </div>
+      <div id="privacy">
+        <h4>Privacy</h4>
+        <p>This site sets no cookies and uses no analytics or trackers. It is hosted on GitHub Pages, which may log visitors' IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      </div>
+    </div>
+    <div class="wrap foot-legal">
+      <span>© 2026 Vigildex. All rights reserved.</span>
+      <span>Product names are trademarks of their owners and are named only to describe integrations. Product previews use sample data.</span>
     </div>
   </footer>
 </body>
