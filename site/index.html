@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vigildex: intelligence into action</title>
+  <meta name="description" content="Vigildex works out which of your customers are affected by an advisory, an end-of-life date or an alert pattern, proves it with evidence, and turns it into one approved action per customer.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="./" aria-label="Vigildex home">
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x=".5" y=".5" width="31" height="31" rx="7" class="logo-tile"/>
+          <path d="M8 9l8 15 8-15" fill="none" class="logo-outer" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12.5 9 16 15.5 19.5 9" fill="none" class="logo-inner" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Vigil<span class="accent">dex</span></span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#access">Request access</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="status">In early development. Not yet production-ready.</p>
+        <h1>Intelligence into action.</h1>
+        <p class="lead">Vigildex tells a service provider which of its customers are affected by something (a vulnerability, an end-of-life date, an alert pattern), proves it with evidence, and turns it into one approved action per customer: a mail, a case or a check.</p>
+        <p class="lead">It works with the tools you already run. It does not replace them.</p>
+        <p><a class="button" href="#access">Request early access</a></p>
+      </div>
+    </section>
+
+    <section id="features" class="wrap">
+      <h2>What it does</h2>
+      <div class="grid">
+        <article>
+          <h3>Advisories</h3>
+          <p>Pulls vendor advisories from several sources, including CSAF feeds, and merges records about the same issue into one. Each advisory shows severity, known exploitation (KEV) and exploit likelihood (EPSS), and the fixed releases where the vendor publishes them.</p>
+        </article>
+        <article>
+          <h3>Exposure</h3>
+          <p>Matches advisories against your installed base and shows which customers and devices are affected. Inferences are labelled as such and are never shown as confirmed facts.</p>
+        </article>
+        <article>
+          <h3>Inventory</h3>
+          <p>Imports devices from your inventory, monitoring and documentation tools into one view per customer and site, with where each fact came from and how fresh it is.</p>
+        </article>
+        <article>
+          <h3>Compliance</h3>
+          <p>Runs best-practice and compliance checks against device configurations and compares them with your baselines, with the evidence behind each result.</p>
+        </article>
+        <article>
+          <h3>Operations for MSPs</h3>
+          <p>Correlates alerts into incidents per customer, runs workflows you design visually, and sends customer mails and tickets only after approval, once per customer, without duplicates.</p>
+        </article>
+        <article>
+          <h3>Multi-tenant by design</h3>
+          <p>Built for MSPs and MSSPs who serve many customers, and for single businesses with many sites. Customer data is kept apart at the database level.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how" class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Connect</strong> the tools you already use through providers: inventory, monitoring, SIEM, ticketing and vendor feeds.</li>
+        <li><strong>Assess</strong> new advisories and events against each customer's devices, with evidence.</li>
+        <li><strong>Review</strong> the affected customers, the recipients and the drafted messages before anything is sent.</li>
+        <li><strong>Act</strong> once per customer: a mail, a case, a check, and track the remediation.</li>
+      </ol>
+      <p>Vigildex runs on your own infrastructure. It needs PostgreSQL; everything else is optional.</p>
+    </section>
+
+    <section id="pricing" class="wrap">
+      <h2>Pricing</h2>
+      <p>Coming soon.</p>
+    </section>
+
+    <section id="access" class="wrap">
+      <h2>Request access</h2>
+      <p>Vigildex is in early development. To ask about early access, write to <a href="mailto:hello@vigildex.ch">hello@vigildex.ch</a>.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>© 2026 Vigildex. All rights reserved.</p>
+      <p>Product names and trademarks of other vendors belong to their owners and are used only to describe compatibility.</p>
+      <p>Privacy: this site sets no cookies and uses no analytics or trackers. It is hosted on GitHub Pages, which may log visitors' IP addresses for security; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    </div>
+  </footer>
+</body>
+</html>
