@@ -4,7 +4,7 @@ Public vigildex.ch website, served by GitHub Pages. Plain HTML and CSS, no build
 
 | Path | What |
 | --- | --- |
-| `site/` | The published files (`index.html`, `404.html`, `styles.css`, `favicon.svg`, self-hosted Inter font in `fonts/` under the OFL) |
+| `site/` | The published files (`index.html`, `imprint.html`, `404.html`, `styles.css`, `favicon.svg`, self-hosted Inter font in `fonts/` under the OFL) |
 | `.github/workflows/pages.yml` | Runs the check and deploys `site/` on every push to `main` |
 | `tools/premerge.sh` | Local check before merging: pages parse, tags close, local links and anchors exist, no scripts or third-party assets |
 
